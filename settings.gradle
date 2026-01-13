@@ -1,0 +1,6 @@
+rootProject.name = 'qa-automation-framework'
+
+include 'modules:framework-core'
+include 'modules:framework-api'
+include 'modules:framework-ui-web'
+include 'modules:framework-mobile'

@@ -1,0 +1,12 @@
+dependencies {
+    // JUnit 5
+    testImplementation platform('org.junit:junit-bom:5.10.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+
+    // Logging
+    implementation 'org.slf4j:slf4j-api:2.0.16'
+    runtimeOnly 'ch.qos.logback:logback-classic:1.5.6'
+
+    // Assertions (opcional pero recomendado)
+    testImplementation 'org.assertj:assertj-core:3.26.3'
+}
